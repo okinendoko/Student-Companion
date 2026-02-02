@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Campanion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Campanion</h1>
+    <div class="card">
+    <!--Study Planner-->
+    <h2>smart Study Planner </h2>
+    <input type="text" id="Course" placeholder="Course name">
+    <input type="text" id="task" placeholder="task (assignment, exam)">
+    <input type="date" id="duedate"> 
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+    </div>
+    <div class="card">
+    <!--GPA TRACKER-->
+    <h2>GPA Tracker</h2>
+    <input type="text" id="gpaCourse" placeholder="Course name">
+    <input type="number" id="credits" placeholder="credits">
+    <select id="grade">
+        <option value="">Select Grade</option>
+        <option value="4">A</option>
+        <option value="3">B</option>
+        <option value="2">C</option>
+        <option value="1">D</option>
+        <option value="0">F</option>
+
+    </select>
+    <button onclick="addGrade()">Add Grade</button>
+    <h3>Your GPA: <span id="gpa">0.00</span></h3>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
